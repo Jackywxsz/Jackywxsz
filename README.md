@@ -1,7 +1,7 @@
 # Hi, I'm Jacky 👋
 
 内容策划负责人，正在转型 AI Builder。  
-目前在杭州，进行企业营销方向的 AI 落地实践。
+营销向企业AI落地ing
 
 My Website: https://www.jackywxsz.club/index.html
 
